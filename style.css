@@ -1,0 +1,69 @@
+:root {
+  --bg-dark: #1B1D1F;
+  --bg-paper: #ECE9E2;
+  --steel: #3A6EA5;
+  --orange: #E85C1C;
+  --yellow: #F2B705;
+  --ink: #23262B;
+  --muted: #6B7280;
+  --line: #D8D3C8;
+}
+
+body { margin: 0; }
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+      .font-display { font-family: 'Oswald', sans-serif; letter-spacing: 0.02em; }
+      .font-body { font-family: 'Inter', sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', monospace; }
+      .font-script { font-family: 'Berkshire Swash', cursive; }
+      .modal-form-ink { color: var(--ink); }
+      .modal-form-ink input, .modal-form-ink select, .modal-form-ink textarea {
+        color: var(--ink);
+        font-weight: 500;
+      }
+      .bg-dark { background: var(--bg-dark); }
+      .bg-paper { background: var(--bg-paper); }
+      .text-ink { color: var(--ink); }
+      .text-muted2 { color: var(--muted); }
+      .text-paper { color: var(--bg-paper); }
+      .text-steel { color: var(--steel); }
+      .text-orange { color: var(--orange); }
+      .border-line { border-color: var(--line); }
+      .btn-primary { background: var(--orange); color: #fff; }
+      .btn-primary:hover { background: #cf5015; }
+      .btn-ghost { border: 1px solid var(--line); color: var(--ink); background: transparent; }
+      .btn-ghost:hover { border-color: var(--steel); color: var(--steel); }
+      .chip { border: 1px solid var(--line); }
+      .chip.active { background: var(--ink); color: var(--bg-paper); border-color: var(--ink); }
+      .chip-dark { border: 1px solid rgba(255,255,255,0.25); color: #fff; }
+      .chip-dark.active { background: var(--orange); border-color: var(--orange); }
+      .st-ok { background: #E1EBDD; color: #2F5B31; }
+      .st-low { background: #FBEBC7; color: #7A5A05; }
+      .st-out { background: #F3DCDA; color: #8C2E28; }
+      .st-tbd { background: #E4E7EC; color: #495060; }
+      .header-grid {
+        background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+        background-size: 20px 20px;
+      }
+      .hotspot circle:first-child { transition: r 0.15s ease; }
+      .hotspot:hover circle:first-child { r: 17; }
+      .card-product { border: 1px solid var(--line); background: #fff; }
+      .print\\:flex { display: none; }
+      @media print {
+        body * { visibility: hidden; }
+        .printable, .printable * { visibility: visible; }
+        .printable { position: absolute; left: 0; top: 0; width: 100%; padding: 24px 30px !important; }
+        .no-print { display: none !important; }
+        .print\\:flex { display: flex !important; }
+        @page { size: A4; margin: 12mm; }
+        .print-title { font-size: 26px !important; }
+        .print-subtitle { font-size: 18px !important; }
+        .print-date { font-size: 14px !important; }
+        .print-kpi { padding: 20px !important; }
+        .print-kpi-label { font-size: 13px !important; }
+        .print-kpi-value { font-size: 40px !important; }
+        .print-table { font-size: 15px !important; }
+        .print-th { font-size: 14px !important; padding: 12px !important; }
+        .print-td { font-size: 14px !important; padding: 10px 12px !important; }
+        .print-pill { font-size: 14px !important; padding: 5px 14px !important; }
+      }
